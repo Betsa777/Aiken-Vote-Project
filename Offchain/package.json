@@ -1,0 +1,39 @@
+{
+  "name": "vote-interface",
+  "version": "1.0.0",
+  "description": "an interface for election",
+  "main": "index.js",
+  "type": "module",
+  "types": "types.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "  tsx main.ts",
+    "dev": "node --import=tsx --watch src/index.ts",
+    "build": "tsc"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@lucid-evolution/lucid": "^0.4.29",
+    "@meshsdk/common": "^1.9.0-beta.65",
+    "@meshsdk/core": "^1.9.0-beta.65",
+    "@meshsdk/wallet": "^1.9.0-beta.65",
+    "@types/africastalking": "^0.6.2",
+    "africastalking": "^0.7.3",
+    "bcrypt": "^5.1.1",
+    "cbor": "^10.0.9",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5",
+    "express": "^4.21.2",
+    "lucid-cardano": "^0.10.11",
+    "mysql2": "^3.14.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/dotenv": "^6.1.1",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
